@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ARUN M | PORTFOLIO</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:"Times New Roman", Times, serif;background:#2b2b2b;color:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1060px;margin:auto;padding:24px}
+
+    header{background:#FFD700;color:#000;text-align:center;padding:28px 18px}
+    header img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #fff;display:block;margin:0 auto 14px}
+    header h1{letter-spacing:2px;font-size:2rem}
+    header p{font-size:1.1rem}
+
+    section{margin:24px 0}
+    h2{display:inline-block;border-bottom:4px solid #FFD700;padding-bottom:6px;letter-spacing:1px}
+    .section-title{font-size:1.35rem;color:#fff;text-transform:uppercase}
+
+    ul.clean{list-style:none}
+    ul.clean li{padding:6px 0}
+
+    .projects{background:#FFF9E6;color:#111;border-radius:10px;padding:20px}
+    .projects h2{color:#111}
+    .projects .hint{font-size:.95rem;opacity:.8;margin:6px 0 14px}
+
+    .project{border:2px solid #FFD700;border-radius:10px;background:#fff;margin:14px 0;overflow:hidden}
+    .project summary{
+      list-style:none;cursor:pointer;padding:14px 16px;display:flex;align-items:center;gap:10px;
+      font-weight:bold;color:#111
+    }
+    .project summary::-webkit-details-marker{display:none}
+    .project .chev{transition:transform .2s ease}
+    details[open] .chev{transform:rotate(90deg)}
+    .project .subtitle{font-weight:normal;color:#444}
+    .project .body{padding:0 16px 16px;color:#222;background:#fff}
+    .meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 10px}
+    .meta .tag{border:1px solid #FFD700;padding:4px 8px;border-radius:999px;font-size:.85rem;background:#FFFADE}
+    .project ul{margin-left:18px}
+    .project ul li{margin:6px 0}
+
+    .card{background:#1f1f1f;border:1px solid #3a3a3a;border-radius:10px;padding:16px}
+
+    .contact-wrap{background:#000;border-radius:10px;padding:18px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+    .icon-btn{
+      width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+      background:#2b2b2b;border:2px solid #FFD700;color:#FFD700;transition:transform .15s ease, box-shadow .15s ease
+    }
+    .icon-btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+    .sr-only{position:absolute;left:-9999px}
+
+    footer{text-align:center;background:#FFD700;color:#000;padding:14px;margin-top:22px}
+
+    @media (max-width:640px){
+      header h1{font-size:1.6rem}
+      header p{font-size:1rem}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="photo.jpg" alt="ARUN M">
+    <h1>ARUN M</h1>
+    <p>ENTRY-LEVEL JAVA FULL STACK DEVELOPER</p>
+  </header>
+
+  <main class="container">
+    <section class="about">
+      <h2 class="section-title">ABOUT ME</h2>
+      <p style="margin-top:10px">
+        Motivated IT graduate skilled in Java, web development, and databases, seeking an entry-level software development role to apply and grow in a real-world environment.
+      </p>
+    </section>
+
+    <section class="skills">
+      <h2 class="section-title">TECHNICAL SKILLS</h2>
+      <ul class="clean" style="margin-top:10px">
+        <li><b>Languages:</b> Java, Python (Fundamentals)</li>
+        <li><b>Web:</b> HTML, CSS, JavaScript, Bootstrap</li>
+        <li><b>Database:</b> SQL, MySQL</li>
+        <li><b>Frameworks:</b> Spring Boot, TensorFlow, OpenCV (Fundamentals)</li>
+        <li><b>Tools:</b> VS Code, NetBeans, Eclipse</li>
+      </ul>
+    </section>
+
+    <section class="projects">
+      <h2 class="section-title">PROJECTS</h2>
+      <p class="hint">Tap/Click a project to see full details.</p>
+
+      <!-- Project 1 -->
+      <details class="project">
+        <summary>
+          <i class="fa-solid fa-angle-right chev"></i>
+          TRAFFIC SIGN DETECTION WITH VOICE ALERTS (YOLO)
+          <span class="subtitle">— Real-time detection + Tamil/English TTS</span>
+        </summary>
+        <div class="body">
+          <div class="meta">
+            <span class="tag">Python</span><span class="tag">YOLO</span>
+            <span class="tag">TensorFlow</span><span class="tag">OpenCV</span>
+            <span class="tag">TTS</span><span class="tag">Real-time</span>
+          </div>
+          <p><b>Purpose:</b> Reduce missed traffic signs and improve driver response with instant voice alerts.</p>
+          <ul style="margin-top:6px">
+            <li><b>Live Video Input:</b> Camera captures real-time road footage.</li>
+            <li><b>YOLO Detection:</b> Each frame scanned to detect traffic signs.</li>
+            <li><b>Confidence Check:</b> Only detections above a threshold are accepted.</li>
+            <li><b>Voice Alert:</b> Detected sign name converted to speech (Tamil/English) and played instantly.</li>
+            <li><b>Driver Action:</b> Audio cues help timely maneuvers, reducing accident risk.</li>
+          </ul>
+          <ul style="margin-top:10px">
+            <li><b>Accuracy:</b> ~95% mAP on a custom traffic sign dataset.</li>
+            <li><b>Speed:</b> 25–35 FPS end-to-end.</li>
+            <li><b>Latency:</b> &lt; 0.5s from detection to audio alert.</li>
+            <li><b>Outcome:</b> Improved response time and fewer missed signs in tests.</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Project 2 -->
+      <details class="project">
+        <summary>
+          <i class="fa-solid fa-angle-right chev"></i>
+          MINI PROJECT – E-COMMERCE CONSOLE APPLICATION
+          <span class="subtitle">— Java, OOP, ArrayList</span>
+        </summary>
+        <div class="body">
+          <div class="meta">
+            <span class="tag">Java</span><span class="tag">OOP</span>
+            <span class="tag">ArrayList</span><span class="tag">Console App</span>
+          </div>
+          <p><b>Purpose:</b> Console-based e-commerce system with smooth navigation and dynamic cart using ArrayList.</p>
+          <ul style="margin-top:6px">
+            <li><b>Product List:</b> Shows products with name, price, and ID.</li>
+            <li><b>User Selection:</b> User enters product ID & quantity to add to cart.</li>
+            <li><b>Cart Storage:</b> Items stored in an ArrayList for dynamic management.</li>
+            <li><b>Order Review:</b> View cart, remove items, change quantities.</li>
+            <li><b>Checkout:</b> Final order summary with total price.</li>
+          </ul>
+          <p style="margin-top:10px"><b>Result:</b></p>
+          <ul>
+            <li>Handled add/remove/update operations on cart items.</li>
+            <li>Smooth console navigation and user-friendly interaction.</li>
+            <li>Applied OOP (encapsulation, method reuse) effectively.</li>
+            <li>Improved scalability using ArrayList.</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+
+    <section class="education">
+      <h2 class="section-title">EDUCATION</h2>
+      <ul class="clean" style="margin-top:10px">
+        <li><b>Master of Science (IT)</b> — Bishop Heber College, 2023–2025 — CGPA: 8.5</li>
+        <li><b>Bachelor of Science (IT)</b> — Jamal Mohammed College, 2020–2023 — CGPA: 7.8</li>
+      </ul>
+    </section>
+
+    <!-- CERTIFICATION -->
+    <section class="certification">
+      <h2 class="section-title">CERTIFICATION</h2>
+      <div class="card" style="margin-top:10px">
+        <p><b>Java Full Stack Web Development</b> (3 months) — Sysent Technologies, Tiruchirappalli</p>
+        <ul style="margin-top:8px">
+          <li>Hands-on practice across front-end, back-end, and databases.</li>
+          <li>Practical exercises to strengthen development skills.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- INTERNSHIP -->
+    <section class="internship">
+      <h2 class="section-title">INTERNSHIP</h2>
+      <div class="card" style="margin-top:10px">
+        <p><b>Web Development</b> — Media Wave Technologies, Tiruchirappalli (3 months)</p>
+        <ul style="margin-top:8px">
+          <li>Built responsive pages with HTML, CSS, JavaScript, Bootstrap.</li>
+          <li>Supported back-end SQL integration and basic data flows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2 class="section-title">CONTACT</h2>
+      <div class="contact-wrap" style="margin-top:12px">
+        <a class="icon-btn" href="mailto:arunmuniyaiya@gmail.com" title="Email">
+          <span class="sr-only">Email</span><i class="fa-solid fa-envelope"></i>
+        </a>
+        <a class="icon-btn" href="tel:+916374680367" title="Phone">
+          <span class="sr-only">Phone</span><i class="fa-solid fa-phone"></i>
+        </a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/arunmuniyaiya" target="_blank" title="LinkedIn">
+          <span class="sr-only">LinkedIn</span><i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a class="icon-btn" href="https://github.com/arunmuniyaiya9865" target="_blank" title="GitHub">
+          <span class="sr-only">GitHub</span><i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 ARUN M | PORTFOLIO</footer>
+</body>
+</html>
